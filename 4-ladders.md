@@ -4,9 +4,7 @@ Sorted by the idea you need, not by topic tag. Within a ladder the problems get 
 
 Rules:
 
-- Run the full [solve loop](2-solve-loop.md) on each. Paper first.
 - 30 minutes of honest effort before any hint.
-- Assisted solves go into [mistakes.md](mistakes.md) and get redone three days later.
 - Move to the next ladder when you solve two in a row alone. You do not need to finish a ladder.
 
 Link format: `https://codeforces.com/problemset/problem/1520/D`.
